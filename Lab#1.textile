@@ -11,4 +11,4 @@ Task description:
 4. Chat application UML diagram is saved under documentation directory
 5. Created 3 milestones, 6 issues, board and burn down chart
  
-!https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial1/Documentation/chat_application.PNG!
+!https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial1/Documentation/chat_application.PNG
