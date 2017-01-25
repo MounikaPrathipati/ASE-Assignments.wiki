@@ -16,5 +16,4 @@ UML Diagram:
 !https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial1/Documentation/chat_application.PNG!
 
 Analytical Graph:
-
 !https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial1/Documentation/Analyticalgraph.PNG!
