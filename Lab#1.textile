@@ -10,5 +10,11 @@ Task description:
 3. Created two directories in Tutorial1 folder (Documentation, Source)
 4. Chat application UML diagram is saved under documentation directory
 5. Created 3 milestones, 6 issues, board and burn down chart
+
+UML Diagram:
  
 !https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial1/Documentation/chat_application.PNG!
+
+Analytical Graph:
+
+https://github.com/MounikaPrathipati/ASE-Assignments/milestones#reports?report=burndown&milestoneId=2275985
