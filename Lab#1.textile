@@ -3,4 +3,5 @@
         **2. Create a board, 3 iterations, 5 tasks.**
         **3. Create a wiki page.**
         **4. Create a repository with two directories (source and documentation). Put screenshot of UML diagram and analytical graph under documentation directory**
-!https://creately.com/app/?tempID=iy9osnaz2#(Chat_app)!
+
+!https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial1/Documentation/chat_application.PNG!
