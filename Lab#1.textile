@@ -4,4 +4,11 @@
         **3. Create a wiki page.**
         **4. Create a repository with two directories (source and documentation). Put screenshot of UML diagram and analytical graph under documentation directory**
 
+Task description:
+1. Created new repository, Name - ASE-Assignments
+2. Created a new folder, Name - Tutorial1
+3. Created two directories in Tutorial1 folder (Documentation, Source)
+4. Chat application UML diagram is saved under documentation directory
+5. Created 3 milestones, 6 issues, board and burn down chart
+ 
 !https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial1/Documentation/chat_application.PNG!
