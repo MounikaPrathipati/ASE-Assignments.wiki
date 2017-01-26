@@ -23,3 +23,11 @@ Milestone2
 !https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial1/Documentation/Milestone2.PNG!
 Milestone3
 !https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial1/Documentation/Milestone3.PNG!
+Issues:
+!https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial1/Documentation/issues.PNG!
+Milestones:
+!https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial1/Documentation/milestones.PNG!
+Commit:
+!https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial1/Documentation/commit.PNG!
+Two directories
+!https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial1/Documentation/directories.PNG!
