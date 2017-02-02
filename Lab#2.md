@@ -16,13 +16,33 @@
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial2/Documentation/Home_page.PNG)
 Screenshots:
 Login page:
-![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial2/Documentation/login_screen1.PNG)
+
+![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial2/Documentation/login_screen.png)
+
+Invalid login:
+
+![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial2/Documentation/invalid_screen.png)
+
+Login successful:
+
+![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial2/Documentation/login_screen1.png)
+
 Register page:
-![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial2/Documentation/register_screen1.PNG)
+
+![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial2/Documentation/register_screen.png)
+
+Register successful:
+
+![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial2/Documentation/register_screen1.png)
+
 Home page:
+
 Directions:
+
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial2/Documentation/Direction_screen.PNG)
+
 Weather report:
+
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial2/Documentation/Weather_screen.PNG)
 
 
