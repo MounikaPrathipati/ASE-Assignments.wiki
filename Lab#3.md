@@ -38,7 +38,7 @@ Index page
 
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial3/Documentation/index.png)
 
-Enter city name
+Enter city name and Get restaurants
 
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial3/Documentation/index2.png)
 
