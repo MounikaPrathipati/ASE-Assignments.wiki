@@ -4,6 +4,10 @@
 ## Create an Android Application that uses any API of choice from the following page.
 ## The app must have a login page, registration page and on successful login it must take the user to the application interaction page. 
 
+**API used from - https://www.uclassify.com/ - Sentiment Analysis**
+
+This classifier determines if a text is positive or negative. It is well suited for both short and long texts (tweets, Facebook statuses, blog posts, product reviews etc). 
+
 ### Screenshots
 
 **Application Icon**
