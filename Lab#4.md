@@ -12,41 +12,41 @@ This classifier determines if a text is positive or negative. It is well suited 
 
 **Application Icon**
 
-![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial4/Source/Screenshots/myApp.PNG)
+![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial4/Documentation/Screenshots/myApp.PNG)
 
  
 **Login Page**
 
-![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial4/Source/Screenshots/login_page.PNG)
+![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial4/Documentation/Screenshots/login_page.PNG)
 
 **Login to account**
 
-![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial4/Source/Screenshots/login1.PNG)
+![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial4/Documentation/Screenshots/login1.PNG)
 
 **Invalid Login**
 
-![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial4/Source/Screenshots/invalid_login.PNG)
+![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial4/Documentation/Screenshots/invalid_login.PNG)
 
 **Register Page**
 
-![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial4/Source/Screenshots/Register_page.PNG)
+![](https://github.com/MounikaPrathipati/ASE-assignments/blob/master/Tutorial4/Documentation/Screenshots/Register_page.PNG)
 
 **New account creation**
 
-![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial4/Source/Screenshots/register1.PNG)
+![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial4/Documentation/Screenshots/register1.PNG)
 
 **Home Page**
 
-![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial4/Source/Screenshots/Home_page.PNG)
+![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial4/Documentation/Screenshots/Home_page.PNG)
 
 ### Sentimental Analysis
 
 **Positive case**
 
-![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial4/Source/Screenshots/output1.PNG)
+![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial4/Documentation/Screenshots/output1.PNG)
 
 **Negative case**
 
-![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial4/Source/Screenshots/output2.PNG)
+![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial4/Documentation/Screenshots/output2.PNG)
 
 
