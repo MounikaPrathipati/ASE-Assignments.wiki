@@ -6,7 +6,8 @@
 ### 3.Also create a mobile application related to your project. Application should have good UI/UX. Design a good UI using a wireframe tool. 
 ### 4.Write at least 3 unit test cases related to your application.
 
-**In lab assignment 3 I have used Zomato API to search a list of restaurants in a city. Then I used Alchemy API to get its review, positive and negative response.**
+### Solution:
+**In lab assignment 3, I had used Zomato API to search a list of restaurants in a city. Then I used Alchemy API to get its review, positive and negative response.**
 
 **For this lab assignment, I have used Foursquare API to search a boutique in a particular city, then I have used uClassify gender analysis API to find how many people have already search for that boutique.**
 
@@ -43,6 +44,12 @@
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial7/Documentation/result3.PNG)
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial7/Documentation/result4.png)
 
+### Android setup:
+
+![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial7/Documentation/androidsetup1.PNG)
+![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial7/Documentation/androidsetup2.PNG)
+
+
 ### Android screenshots:
 **Login:**
 
@@ -65,4 +72,6 @@
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial7/Documentation/result1-android.png)
 
 
+### Test cases:
 
+![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial7/Documentation/testcases.PNG)
