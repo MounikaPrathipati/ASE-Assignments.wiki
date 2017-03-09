@@ -33,10 +33,13 @@
 
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial7/Documentation/main.PNG)
 
-**Result:**
+**Result1:**
 
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial7/Documentation/result1.PNG)
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial7/Documentation/result2.png)
+
+**Result2:**
+
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial7/Documentation/result3.PNG)
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial7/Documentation/result4.png)
 
