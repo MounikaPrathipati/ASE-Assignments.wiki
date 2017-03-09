@@ -15,6 +15,7 @@
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial7/Documentation/wireframes/login.PNG)
 
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial7/Documentation/wireframes/register.PNG)
+
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial7/Documentation/wireframes/main%20screen.PNG)
 
 ### Web screenshots:
@@ -43,9 +44,11 @@
 **Login:**
 
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial7/Documentation/login-android.png)
+![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial7/Documentation/login1-android.png)
 
 **Register:**
 
+![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial7/Documentation/register1-android.png)
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial7/Documentation/register-android.png)
 
 **Main page:**
@@ -56,6 +59,7 @@
 **Result:**
 
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial7/Documentation/result-android.png)
+![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial7/Documentation/result1-android.png)
 
 
 
