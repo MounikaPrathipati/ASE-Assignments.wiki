@@ -8,7 +8,7 @@
 
 ### Solution:
 
-**For this lab assignment 7, I had used Foursquare API to search a boutique in a particular city,uClassify gender analysis API to find how many people have already search for that boutique.**
+**In lab assignment 7, I had used Foursquare API to search a boutique in a particular city,uClassify gender analysis API to find how many people have already search for that boutique.**
 
 **For lab #8, as an extension to lab#7 I have added the below Plugins:**
 **Cordova Plugin - Splashscreen**
