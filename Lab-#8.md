@@ -41,19 +41,22 @@
 
 **YSlow screenshots:**
 **Login page:**
-
+**Grade:**
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial8/Documentation/YSlow-login.png)
 
+**Statistics:**
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial8/Documentation/YSlow-login1.png)
 
 **Register page:**
-
+**Grade:**
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial8/Documentation/YSlow-register.png)
 
+**Statistics:**
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial8/Documentation/YSlow-register1.png)
 
 **Main page:**
-
+**Grade:**
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial8/Documentation/YSlow-main.png)
 
+**Statistics:**
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial8/Documentation/YSlow-main1.png)
