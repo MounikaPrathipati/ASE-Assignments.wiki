@@ -23,25 +23,32 @@ Whether the number is a valid number or not, Local format, International format,
 
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial9/Documentation/json.png)
 
+
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial9/Documentation/json2.png)
+
 
 **Main Page:**
 
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial9/Documentation/main%20page.png)
 
+
 **Result #1: Valid phone number 1**
 
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial9/Documentation/valid1.png)
 
+
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial9/Documentation/valid2.png)
+
 
 **Result #2: Valid phone number 2**
 
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial9/Documentation/valid3.png)
 
+
 **Result #3: Invalid phone number**
 
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial9/Documentation/invalid.png)
+
 
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial9/Documentation/invalid1.png)
 
