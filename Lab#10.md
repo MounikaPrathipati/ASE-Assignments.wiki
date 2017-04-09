@@ -72,7 +72,7 @@
 
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial10/Documentation/deleted.PNG)
 
-**Record deleted from database **
+**Record deleted from database**
 
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial10/Documentation/delete_db.png)
 
