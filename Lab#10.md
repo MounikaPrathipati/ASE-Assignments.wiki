@@ -11,7 +11,9 @@
 
 ### Screenshots:
 
-### Register Page:
+### Insert record:
+
+**Register page**
 
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial10/Documentation/register%20page.png)
 
