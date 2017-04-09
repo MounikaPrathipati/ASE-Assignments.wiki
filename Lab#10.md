@@ -38,7 +38,7 @@
 
 ### Update a record:
 
-**Updating Record 1 **
+**Updating Record 1**
 
 ![](https://github.com/MounikaPrathipati/ASE-Assignments/blob/master/Tutorial10/Documentation/update.png)
 
